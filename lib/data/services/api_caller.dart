@@ -6,7 +6,7 @@ import 'package:logger/logger.dart';
 import 'package:task_manager/my_app.dart';
 import 'package:task_manager/ui/controller/auth_controller.dart';
 import 'package:task_manager/ui/screens/login_screen.dart';
-
+//
 class ApiCaller {
   static final Logger _logger = Logger();
 
@@ -115,23 +115,23 @@ class ApiCaller {
   static _logRequest(String url, {Map<String, dynamic>? body}) {
     _logger.i(
       "URL => $url"
-      "\nBody => $body",
+          "\nBody => $body",
     );
   }
 
   static _logResponse(String url, Response response) {
     _logger.i(
       "URI => $url"
-      "\nStatus => ${response.statusCode}"
-      "\nResponse => ${response.body}",
+          "\nStatus => ${response.statusCode}"
+          "\nResponse => ${response.body}",
     );
   }
 
   static _logResponse2(Uri url, Response response) {
     _logger.i(
       "URL => $url"
-      "\nStatus => ${response.statusCode}"
-      "\nResponse => ${response.body}",
+          "\nStatus => ${response.statusCode}"
+          "\nResponse => ${response.body}",
     );
   }
 
@@ -141,7 +141,7 @@ class ApiCaller {
     Navigator.pushNamedAndRemoveUntil(
       TaskManager.navigatorS.currentContext!,
       LoginScreen.name,
-      (predicate) => false,
+          (predicate) => false,
     );
   }
 }

@@ -6,7 +6,7 @@ class Urls {
   static const String createTaskUrl = "$_baseURL/createTask";
   static const String taskStatusCountUrl = "$_baseURL/taskStatusCount";
   static const String profileUpdateUrl = "$_baseURL/ProfileUpdate";
-
+//
   static String taskStatusUrl(String status) => "$_baseURL/listTaskByStatus/$status";
 
   static String statusUpdateUrl(String id, String status) => "$_baseURL/updateTaskStatus/$id/$status";

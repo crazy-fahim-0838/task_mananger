@@ -8,7 +8,7 @@ import 'package:task_manager/ui/screens/login_screen.dart';
 import 'package:task_manager/ui/widget/background_image.dart';
 import 'package:task_manager/ui/widget/centered_progress.dart';
 import 'package:task_manager/ui/widget/snack_message.dart';
-
+//
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});
 
